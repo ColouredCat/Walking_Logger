@@ -5406,7 +5406,7 @@
 			(justify bottom)
 		)
 	)
-	(gr_text "Walking Logger V0 by Robert Jordan"
+	(gr_text "Walking Logger V1 by Robert Jordan"
 		(at 156.5 136 0)
 		(layer "F.SilkS")
 		(uuid "d2686eff-d833-48db-a388-646ee61e8f23")
