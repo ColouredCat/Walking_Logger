@@ -4,6 +4,11 @@ import time
 class GPS_Module:
     
     def __init__(self, interface, txp, rxp):
+        self.sat = 0
+        self.alt = 0
+        self.lat = 0
+        self.alt = 0
+        
         #setup UART interface and check there are no errors
         self.serial = UART(interface, baudrate=9600, tx=Pin(txp), rx=Pin(rxp))
         
@@ -52,11 +57,14 @@ class GPS_Module:
         self.time = lines[idx+1]
         
         #if latitude is blank, there is no fix
-        if lines[idx+2] == '' or lines[idx+2][-1] == 'V':
+        if lines[idx+2] == '' or lines[idx+2][-1] == 'V' or len(lines) < idx+10:
             return False
         
         #convert lat and long to decimal degrees
-        self.lat, self.long = self.to_degrees(lines[idx+2], lines[idx+4])
+        try:
+            self.lat, self.long = self.to_degrees(lines[idx+2], lines[idx+4])
+        except ValueError:
+            return True
         if lines[idx+3] == 'S':
             self.lat = -self.lat
         if lines[idx+5] == 'W':
