@@ -1,8 +1,15 @@
 ## Walking Logger
 
-A handy pocket-sized device to use while hiking to track you position on a map, heading, and current weather predictions without need for a mobile phone - very handy for cheating on your DofE expeditions!
+A handy pocket-sized device for use outdoors, tracking position and climate conditions without the need for an unreliable mobile phone - very handy for cheating on your DofE expeditions!
 
-This project is part of [Hack Club Stasis](https://stasis.hackclub.com/).
+Funded By [Hack Club](https://hackclub.com/).
+
+### Features
+
+- Gives accurate OSBG grid references
+- Displays real time climate data - temperature, pressure and humidity
+- 8 hour battery life, rechargable with micro USB
+- Pocket sized 118x67mm form factor
 
 ### Components
 
@@ -12,16 +19,36 @@ This project is part of [Hack Club Stasis](https://stasis.hackclub.com/).
 - 2x SSD1306 OLED Display
 - Ansman 16340 Li-ion battery
 
-A complete bill of materials is included in PCB/material.csv.
+See PCB/material.csv for more details.
 
-### PCB and Schematic
+### Electrical Design
 
-The most up to date version of the PCB and schematics is included in the KiCad project in the PCB folder, as well as custom footprints and symbols for the components used freely. Pre-build gerber files are also included in the output folder.
+Components are all through hole, and are assembled on a PCB. The PCB and Schematic were designed using KiCad. Both the KiCad project files and the completed gerber job files are available in PCB/walking_logger.
 
-Current PCB:
+PCB:
 
-![Screenshot from 2026-03-22 14-21-18](https://stasis.hackclub-assets.com/images/1774189849451-go2els.png)
+![PCB](https://raw.githubusercontent.com/ColouredCat/Walking_Logger/refs/heads/main/images/p5.png)
 
-Current Schematic:
+Schematic:
 
-![Screenshot from 2026-03-20 17-56-40](https://stasis.hackclub-assets.com/images/1774030769021-w76hj9.png)
+![Schematic](https://raw.githubusercontent.com/ColouredCat/Walking_Logger/refs/heads/main/images/p4.png)
+
+Assembled PCB:
+
+![Assembled PCB](https://raw.githubusercontent.com/ColouredCat/Walking_Logger/refs/heads/main/images/p6.png)
+
+### Mechanical design
+
+The 3D printed case was designed in OnShape. STLs of both the body and cover - designed to be bolted together - are in the CAD folder.
+
+Side view:
+
+![Side view](https://raw.githubusercontent.com/ColouredCat/Walking_Logger/refs/heads/main/images/p1.png)
+
+Top view of cover:
+
+![Top view of cover](https://raw.githubusercontent.com/ColouredCat/Walking_Logger/refs/heads/main/images/p2.png)
+
+Top view of body:
+
+![Top view of body](https://raw.githubusercontent.com/ColouredCat/Walking_Logger/refs/heads/main/images/p3.png)
