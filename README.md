@@ -35,7 +35,7 @@ Schematic:
 
 Assembled PCB:
 
-![Assembled PCB](https://raw.githubusercontent.com/ColouredCat/Walking_Logger/refs/heads/main/images/p6.png)
+![Assembled PCB](https://raw.githubusercontent.com/ColouredCat/Walking_Logger/refs/heads/main/images/p6.jpg)
 
 ### Mechanical design
 
